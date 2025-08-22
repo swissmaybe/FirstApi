@@ -1,0 +1,6 @@
+@Daniel.FirstApi_HostAddress = http://localhost:5120
+
+GET {{Daniel.FirstApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
